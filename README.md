@@ -55,6 +55,7 @@ Maintained by [Aurum Digital](https://aurumdigital.org). Contributions welcome, 
 - [llms.txt generator](https://aurumdigital.org/tools/llms-txt-generator/) - Create a correctly formatted llms.txt file in the browser.
 - [Organization schema generator](https://aurumdigital.org/tools/organization-schema-generator/) - Build Organization JSON-LD with sameAs profiles.
 - [GEO and SEO diagrams](https://aurumdigital.org/resources/geo-diagrams/) - Embeddable diagrams under CC BY 4.0.
+- [Agent Ready](https://makeagentready.tech/) - Run a free URL audit for AI crawler access and machine-readable content.
 
 ## Measuring visibility in AI answers
 
